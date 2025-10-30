@@ -2,7 +2,6 @@
 
 A command-line application for purchasing metro tickets with route planning, transfer instructions, and graphical metro map visualization.
 
-## Features
 
 -  **Metro Network Management**: View all stations and lines
 -  **Ticket Purchasing**: Buy tickets with automatic route calculation
@@ -12,7 +11,6 @@ A command-line application for purchasing metro tickets with route planning, tra
 -  **Data Persistence**: CSV-based data storage
 -  **User Management**: Multiple user accounts
 
-## Installation
 
 1. **Clone or download the project**
 2. **Install dependencies**:
@@ -20,15 +18,12 @@ A command-line application for purchasing metro tickets with route planning, tra
    pip install -r requirements.txt
    ```
 
-## Usage
 
-### Running the Application
 
 ```bash
 python main.py
 ```
 
-### Main Menu Options
 
 1. ** User Management**
    - Login as existing user
@@ -63,7 +58,6 @@ python main.py
 8. ** Exit**
    - Exit the application
 
-## Sample Metro Network
 
 The system comes with a pre-configured metro network featuring:
 
@@ -71,7 +65,6 @@ The system comes with a pre-configured metro network featuring:
 - **20 Stations**: Including transfer stations
 - **Realistic Connections**: Forming a connected network
 
-### Sample Stations
 
 - **Central Station** (S001) - Main hub
 - **Airport** (S004) - Airport connection
@@ -79,16 +72,13 @@ The system comes with a pre-configured metro network featuring:
 - **Stadium** (S010) - Sports complex
 - **Port District** (S020) - Industrial area
 
-## Data Structure
 
-### CSV Files
 
 - **`stations.csv`**: Station information and connections
 - **`lines.csv`**: Metro line definitions and station orders
 - **`users.csv`**: User account information
 - **`tickets.csv`**: Purchased ticket records
 
-### File Format
 
 **Stations CSV**:
 ```csv
@@ -104,15 +94,12 @@ L001,Red Line,#FF0000,S001;S002;S003;S004
 L002,Blue Line,#0000FF,S005;S006;S007;S008
 ```
 
-## Pricing Model
 
 - **Base Fare**: $2.00
 - **Per Station**: $1.50
 - **Example**: 3 stations = $2.00 + (3 × $1.50) = $6.50
 
-## Technical Details
 
-### Object-Oriented Design
 
 - **Station**: Represents metro stations with connections
 - **Line**: Metro lines with ordered stations
@@ -126,7 +113,6 @@ L002,Blue Line,#0000FF,S005;S006;S007;S008
 - **Transfer Detection**: Line change analysis
 - **Price Calculation**: Distance-based pricing
 
-### Visualization
 
 - **Matplotlib Integration**: Interactive metro maps
 - **NetworkX Support**: Graph visualization
@@ -175,9 +161,7 @@ Generating metro map...
 [Interactive map opens in new window]
 ```
 
-## Troubleshooting
 
-### Common Issues
 
 1. **Matplotlib not displaying maps**:
    ```bash
@@ -192,15 +176,12 @@ Generating metro map...
    - Run from project root directory
    - Check Python path configuration
 
-### System Requirements
 
 - **Python**: 3.8 or higher
 - **Dependencies**: matplotlib, networkx, pandas
 - **OS**: Windows, macOS, Linux
 
-## Development
 
-### Project Structure
 ```
 metro-ticket-system/
 ├── main.py                 # Main application
@@ -220,14 +201,12 @@ metro-ticket-system/
 └── README.md              # This file
 ```
 
-### Adding New Stations
 
 1. Edit `data/stations.csv`
 2. Add station connections
 3. Update line definitions in `data/lines.csv`
 4. Restart application
 
-### Customizing Pricing
 
 Modify pricing in `MetroNetwork` class:
 ```python
@@ -235,11 +214,9 @@ self.base_fare = 2.0
 self.per_station_fare = 1.5
 ```
 
-## License
 
 This project is for educational purposes. Feel free to modify and extend as needed.
 
-## Support
 
 For issues or questions:
 1. Check the troubleshooting section
